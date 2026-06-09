@@ -2,7 +2,6 @@ package com.pluralsight.sneakerdrops;
 
 import com.pluralsight.sneakerdrops.service.DropService;
 import com.pluralsight.sneakerdrops.service.InventoryService;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.stereotype.Component;
 
